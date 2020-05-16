@@ -44,8 +44,10 @@
         "level": "입문",
         "place": "서초동",
         "captain": {
-           "id": 1
-        }
+           "id": 1,
+           "username": "김수민",
+           "thumbnail": null
+        },
         "thumbnail": null
       }
     ],
