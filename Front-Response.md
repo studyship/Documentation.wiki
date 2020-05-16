@@ -1,5 +1,5 @@
 ### 회원가입 카테고리
-```json
+```js
 [
   {
     isActiveCategory: true,
