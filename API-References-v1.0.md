@@ -14,14 +14,14 @@
 
 | name | type | description |
 | :--: | :--: | :---------: |
-| | | |
+| - | - | - |
 
 
 `query`
 
 | name | type | description | etc |
 | :--: | :--: | :---------: | :-: |
-| | | |
+| - | - | - |
 
 **Output**
 
