@@ -1,6 +1,7 @@
 ## Index
 
 1. [Study](#1-Study)
+- `GET` /studies
 
 ## 1. Study
 
